@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PageSpeed Insights — исходный макет и AMP</title>
+<style>
+body{margin:0;background:#f0f4f6;color:#20303d;font:16px/1.55 system-ui,sans-serif}
+main{max-width:62rem;margin:auto;padding:2rem 1rem}
+h1{font-size:clamp(1.7rem,5vw,2.65rem);line-height:1.15;margin:0}
+h2{font-size:1.25rem;margin:0 0 .45rem}
+section{background:#fff;border:1px solid #d5e0e7;border-radius:.65rem;margin-top:1rem;padding:clamp(1rem,3vw,1.5rem)}
+a{color:#095468;text-underline-offset:.2em}
+.table{overflow:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+td,th{padding:.5rem .65rem;border-bottom:1px solid #dce5eb;text-align:center;white-space:nowrap}
+th[scope=row]{text-align:left}thead th{background:#e8f0f5}
+tbody tr:first-child{background:#f0f7f5;font-weight:700}
+</style>
+</head>
+<body><main>
+<header><h1>Исходный макет и AMP</h1>
+<p>Задание 11 · PageSpeed Insights · 9 декабря 2026 г., 21:14 МСК</p>
+<p><a href="https://cwpod.github.io/fullstack-11/">Обычная версия</a> · <a href="https://cwpod.github.io/fullstack-11/amp.html">AMP-версия</a> · <a href="https://github.com/cwpod/fullstack-11">Репозиторий</a></p></header>
+<section><h2>Сравнительная таблица</h2>
+<div class="table"><table>
+<thead><tr><th rowspan="2" scope="col">Показатель</th><th colspan="2" scope="colgroup">Мобильные устройства</th><th colspan="2" scope="colgroup">Компьютер</th></tr>
+<tr><th scope="col">Обычная</th><th scope="col">AMP</th><th scope="col">Обычная</th><th scope="col">AMP</th></tr></thead>
+<tbody><tr><th scope="row">Производительность</th><td>97</td><td>99</td><td>100</td><td>100</td></tr>
+<tr><th scope="row">Специальные возможности</th><td>96</td><td>96</td><td>96</td><td>97</td></tr>
+<tr><th scope="row">Рекомендации</th><td>100</td><td>100</td><td>100</td><td>100</td></tr>
+<tr><th scope="row">Поисковая оптимизация</th><td>100</td><td>100</td><td>100</td><td>100</td></tr>
+<tr><th scope="row">Первое отображение (FCP)</th><td>1,1 сек.</td><td>0,8 сек.</td><td>0,3 сек.</td><td>0,2 сек.</td></tr>
+<tr><th scope="row">Самый крупный элемент (LCP)</th><td>2,6 сек.</td><td>2,3 сек.</td><td>0,5 сек.</td><td>0,6 сек.</td></tr>
+<tr><th scope="row">Блокировка основного потока (TBT)</th><td>50 мс</td><td>0 мс</td><td>20 мс</td><td>0 мс</td></tr>
+<tr><th scope="row">Сдвиг макета (CLS)</th><td>0,002</td><td>0,002</td><td>0,002</td><td>0</td></tr>
+<tr><th scope="row">Индекс скорости (SI)</th><td>1,4 сек.</td><td>1,3 сек.</td><td>0,4 сек.</td><td>0,5 сек.</td></tr><tr><th scope="row">Отчёты Google</th><td><a href="https://pagespeed.web.dev/analysis/https-cwpod-github-io-fullstack-11/so9dexs7hoz2x6iyxq38a5?hl=ru&amp;form_factor=mobile">Отчёт</a></td><td><a href="https://pagespeed.web.dev/analysis/https-cwpod-github-io-fullstack-11-amp-html/3xhtb5rg236jh6hootqsdb?hl=ru&amp;form_factor=mobile">Отчёт</a></td><td><a href="https://pagespeed.web.dev/analysis/https-cwpod-github-io-fullstack-11/so9dexs7hoz2x6iyxq38a5?hl=ru&amp;form_factor=desktop">Отчёт</a></td><td><a href="https://pagespeed.web.dev/analysis/https-cwpod-github-io-fullstack-11-amp-html/3xhtb5rg236jh6hootqsdb?hl=ru&amp;form_factor=desktop">Отчёт</a></td></tr></tbody>
+</table></div></section>
+<section><h2>Результат сравнения</h2>
+<p>На мобильном профиле AMP набрала 99 баллов по производительности, исходная версия набрала 97. FCP и LCP сократились примерно на 0,3 с. Блокировка основного потока снизилась с 50 до 0 мс.</p>
+<p>На компьютере обе версии получили 100 баллов. AMP раньше отобразила первый контент. Самый крупный элемент появился на 0,1 с позже по округлённым значениям PageSpeed.</p>
+</section>
+<section><h2>Условия измерения</h2>
+<p>Один прогон каждой версии на каждом профиле. Сервис проверил публичные страницы с одной площадки GitHub Pages в Lighthouse 13.7.0. На мобильном профиле использована эмуляция Moto G Power. Таблица содержит лабораторные показатели. PageSpeed сообщил об отсутствии полевых данных для этих страниц.</p>
+<p>Обычная страница собирает стили через Less.js в браузере. В AMP стили включены в HTML, а меню, карусель и хронология работают через компоненты AMP. Обе версии используют изображения и шрифты исходного макета.</p>
+</section></main></body></html>
